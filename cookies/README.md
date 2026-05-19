@@ -1,0 +1,2 @@
+## COOKIES:
+### Las cookies en PHP se crean con setcookie() antes de enviar cualquier HTML, usando time() para la expiración y se leen mediante $_COOKIE. Son ideales para recordar preferencias de usuario, como un nombre o tema, almacenando datos pequeños directamente en el navegador del cliente
